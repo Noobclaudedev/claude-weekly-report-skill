@@ -2,7 +2,7 @@
 
 Turn rough notes into a weekly report with an executive summary, completed work, blockers and next steps. The Skill asks Claude to preserve owners and deadlines, flag conflicting updates and avoid guessing at missing details.
 
-[Download weekly-report.zip](https://raw.githubusercontent.com/babylemonader/claude-weekly-report-skill/main/weekly-report.zip) · [Review the instructions](weekly-report/SKILL.md)
+[Download weekly-report.zip](https://raw.githubusercontent.com/Noobclaudedev/claude-weekly-report-skill/main/weekly-report.zip) · [Review the instructions](weekly-report/SKILL.md)
 
 ## Install
 
